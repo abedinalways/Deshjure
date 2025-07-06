@@ -5,6 +5,7 @@ import Services from '../Components/Services';
 import Teams from '../Components/Teams';
 import Benefits from '../Components/Benefits';
 import Merchant from '../Components/Marchant';
+import Reviews from '../Components/Reviews';
 
 const Home = () => {
   return (
@@ -14,7 +15,8 @@ const Home = () => {
       <Services />
       <Teams />
       <Benefits />
-      <Merchant/>
+      <Merchant />
+      <Reviews/>
     </>
   );
 };

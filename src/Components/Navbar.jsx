@@ -17,8 +17,8 @@ const Navbar = () => {
  
   const navEnd = (
     <div className='items-center gap-3 hidden md:flex'>
-      <Link to='login' className='btn  text-white border-green-500 bg-green-500 '>Sign In</Link>
-      <Link to='register' className='btn text-white border-green-500 bg-green-500 '>Sign Up</Link>
+      <Link to='/login' className='btn  text-white border-green-500 bg-green-500 '>Sign In</Link>
+      <Link to='/register' className='btn text-white border-green-500 bg-green-500 '>Sign Up</Link>
     </div>
   )
   const drawer = (
